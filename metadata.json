@@ -1,0 +1,5 @@
+{
+  "name": "AI Screen Reader",
+  "description": "A web application that reads out screen content with a high-quality, AI-generated female voice. Paste any text to have it read aloud, providing an experience similar to services like Speechify.",
+  "requestFramePermissions": []
+}
